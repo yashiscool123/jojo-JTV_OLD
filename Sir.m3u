@@ -237,7 +237,7 @@ https://hjh-545.pages.dev/stream?id=mtvhd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=48240328d04d5e2ea776dd51a8098f8e:2e30947d51d3f5164ba4bb20a8433c7d
+#KODIPROP:inputstream.adaptive.license_key=069a6c35919e5c88b4faad1ebe185bf1:66aa239ec656d95433996a9c726a6b23,261ba43c3edd57e29662e716b888cdd4:ea1b7bc85c88102bbf589fea8d0fb75a
 https://hjh-545.pages.dev/stream?id=musicindia
 #EXTINF:-1 tvg-id="255" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/NDTV_24x7.png" group-title="English",NDTV 24x7
 #KODIPROP:inputstream=inputstream.adaptive
